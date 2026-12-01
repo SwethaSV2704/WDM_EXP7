@@ -1,5 +1,7 @@
-### EX7 Implementation of Link Analysis using HITS Algorithm
-### DATE: 
+### EXP: 7 Implementation of Link Analysis using HITS Algorithm
+
+### REG NO: 212224230285
+
 ### AIM: To implement Link Analysis using HITS Algorithm in Python.
 ### Description:
 <div align = "justify">
@@ -93,5 +95,9 @@ plt.show()
 ```
 
 ### Output:
+<img width="997" height="137" alt="image" src="https://github.com/user-attachments/assets/0e6d2278-38c0-48d1-8d82-bfc35e9d2d56" />
+
+<img width="712" height="496" alt="image" src="https://github.com/user-attachments/assets/abee16c4-fcf0-45f8-adbe-507eec28d241" />
 
 ### Result:
+The HITS algorithm was successfully implemented in Python. Authority and Hub scores for each node were calculated and visualized using a bar chart.
